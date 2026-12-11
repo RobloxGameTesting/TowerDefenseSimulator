@@ -1,0 +1,1 @@
+return { Name = "Null Necromancer", Description = "" }

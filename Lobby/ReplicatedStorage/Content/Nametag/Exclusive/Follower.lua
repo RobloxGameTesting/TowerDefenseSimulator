@@ -1,0 +1,9 @@
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local Enum2 = require(ReplicatedStorage.Shared.Modules.Enum)
+
+return {
+	Name = "Follower",
+	Description = "Follow @paradoxum_games! ❤️",
+	Rarity = Enum2.SkinRarity.Exclusive
+}

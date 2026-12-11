@@ -1,0 +1,42 @@
+local Angles = CFrame.Angles
+local fromRGB = Color3.fromRGB
+local newUDim = UDim.new
+local newColorSequence = ColorSequence.new
+local newNumberSequence = NumberSequence.new
+local newUDim2 = UDim2.new
+local newColorSequenceKeypoint = ColorSequenceKeypoint.new
+local newCFrame = CFrame.new
+local newNumberRange = NumberRange.new
+local newNumberSequenceKeypoint = NumberSequenceKeypoint.new
+local newVector3 = Vector3.new
+local newVector2 = Vector2.new
+return {
+	Values = {
+		[0] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[34] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[38] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[20] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[36] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[4] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[32] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[2] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[8] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[22] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[12] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[10] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[24] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[40] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[48] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[44] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[28] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[18] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[42] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[6] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[30] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[26] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[46] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[14] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691),
+		[16] = newCFrame(0.2252, 1.5748, 0.7713) * Angles(-0.75566, 0.98259, -0.01691)
+	},
+	Eases = {}
+}

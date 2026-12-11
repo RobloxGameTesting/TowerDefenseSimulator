@@ -1,0 +1,2 @@
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+return require((ReplicatedStorage:WaitForChild("Client"):WaitForChild("Modules"):WaitForChild("UnitAnimators"):WaitForChild("EvolvedMechAnimator")))

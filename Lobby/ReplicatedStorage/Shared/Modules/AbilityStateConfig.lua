@@ -1,0 +1,1 @@
+return { USE_OWNER_ABILITY_STATE = true }

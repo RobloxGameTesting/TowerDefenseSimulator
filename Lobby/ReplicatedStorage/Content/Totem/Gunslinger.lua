@@ -1,0 +1,1 @@
+return { Name = "Gunslinger", Description = "Redeemed from Gun Slinger plushie." }

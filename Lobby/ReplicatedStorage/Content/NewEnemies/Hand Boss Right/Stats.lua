@@ -1,0 +1,1 @@
+return require(script.Parent.Parent["Hand Boss"].Stats)

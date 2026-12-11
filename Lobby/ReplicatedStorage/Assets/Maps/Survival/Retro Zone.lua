@@ -1,0 +1,1 @@
+return { Icon = 5618706292, Difficulty = "Normal", Creator = "n_ckg & kvheck" }

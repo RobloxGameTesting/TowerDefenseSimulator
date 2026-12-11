@@ -1,0 +1,1 @@
+return { Icon = 5993677058, Difficulty = "Hard", Creator = "LilDiqsuit" }

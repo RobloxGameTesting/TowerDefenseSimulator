@@ -1,0 +1,1 @@
+return { Speed = 5, MaxHealth = 6, Attributes = {} }

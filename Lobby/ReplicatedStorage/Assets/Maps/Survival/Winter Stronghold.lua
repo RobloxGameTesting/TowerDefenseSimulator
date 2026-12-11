@@ -1,0 +1,1 @@
+return { Icon = 11865722165, Difficulty = "Insane", Creator = "Your_Adversary" }

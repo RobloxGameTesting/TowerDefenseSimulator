@@ -1,0 +1,7 @@
+return {
+	IDLE = 0,
+	SELECTING = 1,
+	SEARCHING = 2,
+	MATCHED = 3,
+	KICKING = 4
+}

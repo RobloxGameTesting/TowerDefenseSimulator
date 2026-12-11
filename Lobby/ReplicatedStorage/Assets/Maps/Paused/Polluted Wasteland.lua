@@ -1,0 +1,1 @@
+return { Icon = 4961946065, Difficulty = "Hard", Creator = "Bisyeet & Beefchoplets" }

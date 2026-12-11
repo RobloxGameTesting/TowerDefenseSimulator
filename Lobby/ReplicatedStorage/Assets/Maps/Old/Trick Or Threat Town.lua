@@ -1,0 +1,1 @@
+return { Icon = 5903212251, Difficulty = "Insane", Creator = "BelowNatural & Bisyeet" }

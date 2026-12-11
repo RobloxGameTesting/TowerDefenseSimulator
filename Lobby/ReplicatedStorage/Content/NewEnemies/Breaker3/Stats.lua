@@ -1,0 +1,43 @@
+return {
+	HealthPerDifficulty = {
+		Easy = 90,
+		Casual = 60,
+		PizzaParty = 100,
+		Badlands = 100,
+		Intermediate = 90,
+		Fallen = 160,
+		Frost = 120,
+		PVP = 100,
+		PVP_lowRanks = 100,
+		PVP_midRanks = 125,
+		PVP_highRanks = 150,
+		PlsDonateHard = 100,
+		Molten = 160,
+		PollutedWasteland = 250,
+		SummerExperimental = 100,
+		Trial = 400,
+		NilZone = 1000,
+		Chapter1Mission6 = 125,
+		Chapter1Mission7 = 200,
+		Chapter1Mission8 = 200
+	},
+	Reward = {
+		Easy = 275,
+		Casual = 60,
+		PizzaParty = 100,
+		Badlands = 200,
+		Intermediate = 90,
+		Frost = 120,
+		PVP = 100,
+		PlsDonateHard = 100,
+		Molten = 325,
+		PollutedWasteland = 200,
+		NilZone = 750,
+		Chapter1Mission7 = 200,
+		Chapter1Mission8 = 200
+	},
+	Speed = 4,
+	MaxHealth = 100,
+	Defense = 20,
+	Attributes = {}
+}

@@ -1,0 +1,5 @@
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+require(ReplicatedStorage.Shared.Modules.Enum)
+
+return { Speed = 2, MaxHealth = 160, Reward = 180, Attributes = {} }

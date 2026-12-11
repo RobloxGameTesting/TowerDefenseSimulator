@@ -1,0 +1,1 @@
+return { Name = "Brawler Lobster", Description = "A brawler infused with the might of a lobster!" }

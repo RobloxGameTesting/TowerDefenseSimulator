@@ -1,0 +1,1 @@
+return { Name = "Commander Aquaman", Description = "Defender of the Abyssal Trench!" }

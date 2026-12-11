@@ -1,0 +1,26 @@
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Create = require(ReplicatedStorage.Shared.Modules.Standalone.Create)
+
+return {
+	DesiredType = "Word",
+	render = function(data): boolean
+		local parent = data.container:Get()
+
+		if parent == data.root then
+			parent = data.labels:Get()[1]
+		end
+
+		for _, v in ipairs(data.labels:Get()) do
+			v.TextColor3 = Color3.new(0, 0, 0)
+		end
+
+		Create("UIStroke", {
+			Color = Color3.new(1, 1, 1),
+			Thickness = 4,
+			Transparency = 0.5,
+			Parent = parent
+		})
+
+		return true
+	end
+}

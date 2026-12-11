@@ -1,0 +1,22 @@
+return {
+	StudsPerBlock = 3,
+	StrikeRadius = 8,
+	FarPlane = 768,
+	StartSeconds = 4,
+	AbductSeconds = 20,
+	DetonateSeconds = 35,
+	OutroSeconds = 5,
+	LifetimeSeconds = 46,
+	AbductHeight = 18,
+	AbductSpeed = 260,
+	BodyFlingSpeed = 320,
+	CorpseLifetime = 6,
+	DebrisCount = 90,
+	DebrisSpeed = 260,
+	ScorchRadius = 90,
+	ShakeStrength = 1.6,
+	ShootSound = "OrbitalStrikeShoot",
+	ShootSoundMinDistance = 150,
+	ShootSoundMaxDistance = 3000,
+	MaxStartDelay = 10
+}

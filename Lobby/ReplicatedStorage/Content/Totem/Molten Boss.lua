@@ -1,0 +1,1 @@
+return { Name = "Molten Boss", Description = "Redeemed from Molten Boss plushie." }

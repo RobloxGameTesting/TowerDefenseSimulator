@@ -1,0 +1,23 @@
+return {
+	Shield = 5000,
+	Speed = 2.5,
+	MaxHealth = 40000,
+	Defense = 100,
+	IntroDelayMin = 5,
+	IntroDelayMax = 8,
+	TargetSearchRange = 30,
+	AttackCooldownMin = 5,
+	AttackCooldownMax = 8,
+	NoTargetRetryDelay = 1,
+	HammerDamage = 300,
+	HammerRadius = 5,
+	HammerBounceRange = 30,
+	HammerTowerStunMin = 5,
+	HammerTowerStunMax = 12,
+	HammerTimeBetweenHits = 0.2,
+	HammerWindupDelay = 0.33,
+	HammerRecoveryDelay = 1.5,
+	MaxHammerHits = 5,
+	Attributes = {},
+	IsHardcore = true
+}

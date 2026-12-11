@@ -1,0 +1,1 @@
+return { Icon = 11432649071, Difficulty = "Insane", Creator = "WikiaColors & Your_Adversary" }

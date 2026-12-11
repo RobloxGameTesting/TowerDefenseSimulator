@@ -1,0 +1,40 @@
+return {
+	Scale = 1.05,
+	MaxHealth = 240,
+	HealthPerDifficulty = {
+		Act1 = 240,
+		Act1Easy = 120,
+		Act2 = 850,
+		Act2Easy = 425,
+		Act3 = 1500,
+		Act3Easy = 625,
+		Act4 = 1850,
+		Act4Easy = 925
+	},
+	ShieldPerDifficulty = { Act4 = 0, Act4Easy = 0 },
+	Speed = 5.5,
+	Attributes = {},
+	RewardThreshold = 0.5,
+	Range = 30,
+	StunDuration = 2.5,
+	UnitDamage = 90,
+	Reward = {
+		Act1 = 420,
+		Act1Easy = 210,
+		Act2 = 600,
+		Act2Easy = 300,
+		Act3 = 3000,
+		Act3Easy = 1500,
+		Act4 = 1250,
+		Act4Easy = 625
+	},
+	InitialAttackDelay = 1.5,
+	Windup = 0.75,
+	Recovery = 1,
+	AttackCooldown = 7,
+	RetargetDelay = 0.1,
+	ProjectileSpeed = 40,
+	MinimumProjectileTime = 0.05,
+	DeathDuration = 0.4,
+	Description = "The Huntress was born from a time when Umbra and Penumbras were hunted like animals. Her spear glows white-hot at the tip, hot enough to pierce through almost any armor. When she stops moving, she has already chosen her target. One had better hope it is not them."
+}

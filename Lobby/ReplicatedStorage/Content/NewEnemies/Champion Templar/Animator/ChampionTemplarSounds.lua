@@ -1,0 +1,13 @@
+return {
+	MinigunDeath = 89145364303374,
+	HammerDeath = 135376125647775,
+	HammerToMinigun = 107145764846230,
+	MinigunToHammer = 110102571184137,
+	HammerSlam = 117062071944233,
+	Throw = 72875110729398,
+	ThrowImpact = 107291356417441,
+	MinigunIntro = 73372724613020,
+	MinigunLoop = 78843324938121,
+	MinigunOutro = 75570026519606,
+	Step = 18427345960
+}

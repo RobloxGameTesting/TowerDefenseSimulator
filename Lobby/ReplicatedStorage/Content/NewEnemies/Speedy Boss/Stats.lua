@@ -1,0 +1,41 @@
+return {
+	Speed = 4,
+	HealthPerDifficulty = {
+		Baby = 1000,
+		Easy = 1300,
+		Casual = 4000,
+		Normal = 1300,
+		Intermediate = 2200,
+		Insane = 1300,
+		Fallen = 1300,
+		PVP = 1300,
+		SummerEasy = 1200,
+		Trial = 2500,
+		Chapter1Mission3 = 850,
+		Chapter1Mission4 = 3500,
+		Chapter1Mission5 = 850,
+		Chapter1Mission6 = 850,
+		Chapter1Mission7 = 4000,
+		Chapter1Mission8 = 6500
+	},
+	MaxHealth = 1300,
+	Reward = {
+		Baby = 1000,
+		Easy = 1300,
+		Casual = 2000,
+		Normal = 1300,
+		Intermediate = 3000,
+		Insane = 1300,
+		Fallen = 1300,
+		PVP = 1300,
+		SummerEasy = 1200,
+		Trial = 2500,
+		Chapter1Mission3 = 700,
+		Chapter1Mission4 = 3500,
+		Chapter1Mission5 = 700,
+		Chapter1Mission6 = 700,
+		Chapter1Mission7 = 2750,
+		Chapter1Mission8 = 2500
+	},
+	Attributes = {}
+}

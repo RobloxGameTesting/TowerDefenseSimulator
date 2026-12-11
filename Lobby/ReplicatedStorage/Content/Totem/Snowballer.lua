@@ -1,0 +1,1 @@
+return { Name = "Snowballer", Description = "throws snowballs" }

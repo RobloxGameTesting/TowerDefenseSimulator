@@ -1,0 +1,1 @@
+return { Icon = 9063808435, Difficulty = "Normal", Creator = "Angermode & Your_Adversary" }

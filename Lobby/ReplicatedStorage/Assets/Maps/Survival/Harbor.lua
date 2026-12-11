@@ -1,0 +1,1 @@
+return { Icon = 11432648280, Difficulty = "Easy", Creator = "GlitchedGadget & Rhyssko" }

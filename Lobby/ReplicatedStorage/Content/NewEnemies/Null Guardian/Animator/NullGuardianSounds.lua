@@ -1,0 +1,9 @@
+return {
+	SwitchPathIntro = 111745785644299,
+	SwitchPath = 127585798885360,
+	SummonClones = 111745785644299,
+	CosmicSpear = 128049207862108,
+	NullAura = 137467692142513,
+	NullBubbleLoop = 115315664755755,
+	CastNullBubble = 125759822203955
+}

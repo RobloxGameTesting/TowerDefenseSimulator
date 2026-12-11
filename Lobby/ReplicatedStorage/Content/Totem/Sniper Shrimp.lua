@@ -1,0 +1,1 @@
+return { Name = "Sniper Shrimp", Description = "" }
